@@ -3,6 +3,7 @@
    Este arquivo é compartilhado por TODAS as páginas (/, /sobre/, /delicias/, ...).
    Use Ctrl+F e o código entre colchetes para achar cada bloco:
      [CSS-01..23] Visual do site (cores, tipografia, menu, banner, cardápio, rodapé...)
+     [CSS-23D]    Formas de pagamento
      [CSS-24]     Regras para quando o JavaScript está desligado
      [CSS-25]     Fotos (arquivos em assets/img/)
    Padrão: todo bloco novo ganha um cabeçalho [CSS-NN] e cada regra um comentário.
@@ -755,6 +756,14 @@ footer{ background:var(--charcoal); border-top:1px solid var(--line-dark); paddi
 .sobre-final strong{ font-weight:700; color:var(--cream); }
 /* Espaço entre a chamada e os botões */
 .sobre-final .btn-row{ margin-top:24px; }
+
+/* ==========================================================================
+   [CSS-23D] FORMAS DE PAGAMENTO (Pix, Cartão, Dinheiro, cupom fiscal)
+   ========================================================================== */
+/* Lista em linha; quebra para a linha de baixo no celular */
+.pay-list{ display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+/* Cada forma de pagamento: caixa simples com contorno */
+.pay-list li{ padding:12px 22px; background:#fff; border:1px solid var(--line-light); border-radius:var(--radius); color:var(--brick); font-weight:700; font-size:1.05rem; }
 
 /* ==========================================================================
    [CSS-24] SEM JAVASCRIPT
